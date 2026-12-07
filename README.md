@@ -1,2 +1,3 @@
-![Seory]([https://share.gemini.google/8a9959wJnlMG](https://drive.google.com/file/d/1kf1maGm4A5OSea_BrOHp7bhe1r8Oa8Nb/view?usp=drive_link))
+<img width="2400" height="1792" alt="Seory" src="https://github.com/user-attachments/assets/00057219-0172-4bc1-b3f7-708caf9867c1" />
+
 ## Status: Work In Process (WIP)
